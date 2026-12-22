@@ -1,0 +1,99 @@
+/* =========================================================
+   ALFAIZABLE LEARNING HUB — Design tokens
+   Single source of truth for colour, type, spacing, motion.
+   ========================================================= */
+
+:root {
+  /* Brand palette (from brand guide) */
+  --brand-royal: #1456C0;
+  --brand-green: #20B832;
+  --brand-yellow: #F5C52B;
+  --brand-white: #FFFFFF;
+
+  /* Derived brand shades */
+  --royal-600: #114AA8;
+  --royal-700: #0D3A87;
+  --royal-100: #E6EEFA;
+  --green-600: #17912A;
+  --green-100: #E7F7EA;
+  --yellow-600: #B88E00;
+  --yellow-100: #FDF6DA;
+
+  /* Neutrals */
+  --navy-900: #0B1B33;     /* deep navy headings */
+  --navy-700: #1E2F4D;
+  --ink-600: #4A5670;      /* body text */
+  --ink-400: #8A94A8;      /* meta text */
+  --grey-200: #DDE2EA;     /* subtle borders */
+  --grey-100: #EEF1F5;
+  --offwhite: #F7F7F4;     /* page background */
+  --surface: #FFFFFF;      /* content surfaces */
+
+  /* Semantic */
+  --color-bg: var(--offwhite);
+  --color-surface: var(--surface);
+  --color-heading: var(--navy-900);
+  --color-text: var(--ink-600);
+  --color-muted: var(--ink-400);
+  --color-border: var(--grey-200);
+  --color-primary: var(--brand-royal);
+  --color-primary-hover: var(--royal-700);
+  --color-accent: var(--brand-green);
+  --color-highlight: var(--brand-yellow);
+  --color-focus: var(--brand-royal);
+
+  /* Typography */
+  --font-display: "Georgia", "Times New Roman", "Iowan Old Style", serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: clamp(1.2rem, 1.1rem + 0.5vw, 1.4rem);
+  --fs-xl: clamp(1.5rem, 1.3rem + 1vw, 1.9rem);
+  --fs-2xl: clamp(1.9rem, 1.5rem + 2vw, 2.9rem);
+  --fs-3xl: clamp(2.3rem, 1.6rem + 3.2vw, 4rem);
+  --lh-tight: 1.15;
+  --lh-body: 1.65;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Layout */
+  --container: 1200px;
+  --container-wide: 1320px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --header-h: 72px;
+
+  /* Radius, borders, elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(11, 27, 51, 0.06);
+  --shadow-md: 0 6px 20px rgba(11, 27, 51, 0.08);
+  --shadow-lg: 0 18px 40px rgba(11, 27, 51, 0.12);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 600ms;
+  --z-header: 100;
+  --z-overlay: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}

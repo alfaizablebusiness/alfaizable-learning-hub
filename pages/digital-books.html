@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Books | ALFAIZABLE Learning Hub</title>
+  <meta name="description" content="Read published digital books with page turns, zoom and full-screen reading.">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body data-root="../" data-page="digital-books">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Reading</p>
+        <h1>Digital Books</h1>
+        <p class="lead">Choose a book and turn the pages. Use the arrow keys, swipe on touch screens, or the controls.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container book-shell">
+        <div class="book-shelf" id="shelf" aria-label="Book list"></div>
+        <section id="viewer" class="reader-wrap" hidden aria-labelledby="reader-title">
+          <div class="reader" id="reader">
+            <div class="reader__bar">
+              <strong id="reader-title" style="color:#fff"></strong>
+              <div class="btn-row">
+                <button class="btn btn--small" id="zoom-out" type="button" aria-label="Zoom out">A−</button>
+                <button class="btn btn--small" id="zoom-in" type="button" aria-label="Zoom in">A+</button>
+                <button class="btn btn--small" id="fullscreen" type="button">Full screen</button>
+              </div>
+            </div>
+            <div class="reader__progress" aria-hidden="true"><span></span></div>
+            <div class="reader__stage" id="reader-stage" aria-live="polite"></div>
+            <div class="reader__controls">
+              <button class="btn btn--small" id="prev-page" type="button">← Previous</button>
+              <label class="visually-hidden" for="page-num">Go to page</label>
+              <input class="reader__num" id="page-num" type="number" min="1" value="1" inputmode="numeric">
+              <span id="page-total" style="color:#E3E9F3;font-size:var(--fs-sm)">of 1</span>
+              <button class="btn btn--small" id="next-page" type="button">Next →</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/render.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pages/digital-books.js" defer></script>
+</body>
+</html>

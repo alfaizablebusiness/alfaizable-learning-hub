@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Topics and Lessons | ALFAIZABLE Learning Hub</title>
+  <meta name="description" content="Structured subjects, topics, modules and lessons with practice quizzes.">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body data-root="../" data-page="topics">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Learn</p>
+        <h1>Topics and Lessons</h1>
+        <p class="lead">Follow a subject from topic to lesson. Use the menu to move between lessons.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <button class="btn btn--secondary lesson-mobile-toggle" id="lesson-menu-toggle" type="button" aria-expanded="false" aria-controls="lesson-sidebar">Lessons menu</button>
+        <div class="lesson-layout">
+          <aside class="lesson-sidebar" id="lesson-sidebar" aria-label="Course outline">
+            <nav id="lesson-nav" aria-label="Lessons"></nav>
+          </aside>
+          <article class="lesson-content" id="lesson-content" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/render.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pages/topics.js" defer></script>
+</body>
+</html>

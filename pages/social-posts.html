@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social Posts | ALFAIZABLE Learning Hub</title>
+  <meta name="description" content="Educational posts from ALFAIZABLE social channels.">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body data-root="../" data-page="social-posts">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Social</p>
+        <h1>Social Posts</h1>
+        <p class="lead">Educational content from our social channels, presented as clean cards.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="toolbar" id="toolbar"></div>
+        <p class="result-meta" id="result-meta" aria-live="polite"></p>
+        <div id="listing" class="grid grid--3"></div>
+      </div>
+    </section>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+      <div class="modal__panel">
+        <div class="modal__head"><h2 id="modal-title"></h2><button class="icon-btn" type="button" data-close aria-label="Close">✕</button></div>
+        <div class="modal__body" id="modal-body"></div>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/render.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pages/listing.js" defer></script>
+</body>
+</html>

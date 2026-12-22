@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | ALFAIZABLE Learning Hub</title>
+  <meta name="description" content="Contact ALFAIZABLE Business and find our social channels.">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body data-root="../" data-page="contact">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Get in touch</h1>
+        <p class="lead">Send a message or use the details below. Contact information appears only once it has been confirmed.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-info" id="contact-info" aria-live="polite"></div>
+        <div>
+          <form id="contact-form" class="card" style="padding:var(--space-5);box-shadow:var(--shadow-sm)" novalidate>
+            <div class="field"><label for="fullName">Full name</label><input class="input" id="fullName" name="fullName" autocomplete="name" required></div>
+            <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="message">Message</label><textarea class="textarea" id="message" name="message" required></textarea></div>
+            <button class="btn btn--primary" type="submit">Send message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+          <h2 style="font-size:var(--fs-lg);margin-top:var(--space-6)">Social channels</h2>
+          <div class="btn-row" id="social-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/render.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pages/contact.js" defer></script>
+</body>
+</html>

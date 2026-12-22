@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Educational Gallery | ALFAIZABLE Learning Hub</title>
+  <meta name="description" content="Photographs and short clips from ALFAIZABLE Business.">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body data-root="../" data-page="gallery">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Gallery</p>
+        <h1>Educational Gallery</h1>
+        <p class="lead">Photographs and clips from our work. Select any image to view it full screen.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="chip-group" id="gallery-filters" style="margin-bottom:var(--space-5)"></div>
+        <div class="gallery" id="gallery" aria-label="Gallery images"></div>
+      </div>
+    </section>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+      <button class="icon-btn lightbox__close" type="button" aria-label="Close viewer">✕</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous">‹</button>
+      <div id="lb-stage" style="width:100%;display:flex;justify-content:center"></div>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next">›</button>
+      <span class="lightbox__count" id="lb-count"></span>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/render.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pages/gallery.js" defer></script>
+</body>
+</html>

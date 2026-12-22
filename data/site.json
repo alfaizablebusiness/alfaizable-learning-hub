@@ -1,0 +1,28 @@
+{
+  "siteName": "ALFAIZABLE Learning Hub",
+  "brand": "ALFAIZABLE Business",
+  "tagline": "Serious learning, clearly structured.",
+  "contact": {
+    "_note": "Leave a value as null until the real details are supplied. The public Contact page shows 'to be provided' for null values and never displays invented details.",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "whatsapp": null,
+    "website": null
+  },
+  "social": {
+    "_note": "Add the real profile URL when supplied. Null links are hidden on the public site.",
+    "facebook": null,
+    "instagram": null,
+    "youtube": null,
+    "linkedin": null,
+    "x": null,
+    "tiktok": null
+  },
+  "homepage": {
+    "featuredPdfIds": [],
+    "featuredBookIds": [],
+    "featuredVideoIds": [],
+    "featuredTopicIds": []
+  }
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALFAIZABLE Learning Hub | Serious learning, clearly structured</title>
+  <meta name="description" content="ALFAIZABLE Learning Hub: PDF resources, digital books, educational videos, lessons, articles and announcements from ALFAIZABLE Business.">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-root="" data-page="home">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="reveal">
+          <div class="hero__rule" aria-hidden="true"></div>
+          <p class="eyebrow">ALFAIZABLE Business · Learning Hub</p>
+          <h1 id="hero-title">Structured learning for <em>serious</em> students.</h1>
+          <p class="lead">Browse vetted PDF resources, read digital books, watch educational videos and work through organised lessons, all in one professional platform.</p>
+          <div class="btn-row" style="margin-top:var(--space-5)">
+            <a class="btn btn--primary" href="pages/library.html">Explore the library</a>
+            <a class="btn btn--secondary" href="pages/pdf-library.html">Browse PDFs</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat"><strong id="stat-resources">–</strong><span>Published resources</span></div>
+            <div class="hero__stat"><strong id="stat-lessons">–</strong><span>Subjects</span></div>
+            <div class="hero__stat"><strong id="stat-team">–</strong><span>Team members</span></div>
+          </div>
+        </div>
+        <aside class="hero__panel reveal" aria-label="What you will find">
+          <h2>Everything in one place</h2>
+          <ul>
+            <li><span class="hero__dot" aria-hidden="true"></span><span>Downloadable PDFs with in-browser preview</span></li>
+            <li><span class="hero__dot" aria-hidden="true"></span><span>Page-turning digital books</span></li>
+            <li><span class="hero__dot" aria-hidden="true"></span><span>Lessons organised by subject, topic and module</span></li>
+            <li><span class="hero__dot" aria-hidden="true"></span><span>Articles, announcements and the team behind the work</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="areas-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Learning areas</p><h2 id="areas-title">Choose where to begin</h2></div>
+          <p>Every area is built around clear structure, so you can move from discovery to study without friction.</p>
+        </div>
+        <div class="bento">
+          <a class="bento__tile bento__tile--tall reveal" href="pages/pdf-library.html">
+            <span class="bento__icon" aria-hidden="true">PDF</span>
+            <div><h3>PDF Library</h3><p>Preview, open or download study documents.</p></div>
+          </a>
+          <a class="bento__tile bento__tile--feature bento__tile--wide reveal" href="pages/digital-books.html">
+            <span class="bento__icon" aria-hidden="true">Book</span>
+            <div><h3>Digital Books</h3><p>An interactive reader with page turns, zoom, full-screen mode and keyboard support.</p></div>
+          </a>
+          <a class="bento__tile reveal" href="pages/videos.html">
+            <span class="bento__icon" aria-hidden="true">▶</span>
+            <div><h3>Educational Videos</h3><p>Filter by category and watch when you are ready.</p></div>
+          </a>
+          <a class="bento__tile reveal" href="pages/topics.html">
+            <span class="bento__icon" aria-hidden="true">Ed</span>
+            <div><h3>Topics and Lessons</h3><p>Subjects, modules and practice quizzes.</p></div>
+          </a>
+          <a class="bento__tile reveal" href="pages/gallery.html">
+            <span class="bento__icon" aria-hidden="true">Img</span>
+            <div><h3>Gallery</h3><p>Photographs and short clips from our work.</p></div>
+          </a>
+          <a class="bento__tile reveal" href="pages/articles.html">
+            <span class="bento__icon" aria-hidden="true">Essay</span>
+            <div><h3>Study Essays</h3><p>Readable articles with related resources.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="pdf-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Featured PDFs</p><h2 id="pdf-title">Study documents</h2></div>
+          <a class="btn btn--ghost" href="pages/pdf-library.html">All PDFs →</a>
+        </div>
+        <div class="grid grid--3" id="home-pdfs" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="books-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Digital books</p><h2 id="books-title">Read in the browser</h2></div>
+          <a class="btn btn--ghost" href="pages/digital-books.html">Open the reader →</a>
+        </div>
+        <div class="grid grid--3" id="home-books"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Educational videos</p><h2 id="videos-title">Watch and learn</h2></div>
+          <a class="btn btn--ghost" href="pages/videos.html">All videos →</a>
+        </div>
+        <div class="grid grid--3" id="home-videos"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="topics-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Latest educational topics</p><h2 id="topics-title">Subjects and lessons</h2></div>
+          <a class="btn btn--ghost" href="pages/topics.html">All topics →</a>
+        </div>
+        <div class="grid grid--3" id="home-topics"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Educational gallery</p><h2 id="gallery-title">Moments from the work</h2></div>
+          <a class="btn btn--ghost" href="pages/gallery.html">Full gallery →</a>
+        </div>
+        <div class="gallery" id="home-gallery"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="social-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Social posts</p><h2 id="social-title">Latest from our channels</h2></div>
+          <a class="btn btn--ghost" href="pages/social-posts.html">All posts →</a>
+        </div>
+        <div class="grid grid--3" id="home-social"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="articles-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Study essays and articles</p><h2 id="articles-title">Read more</h2></div>
+          <a class="btn btn--ghost" href="pages/articles.html">All articles →</a>
+        </div>
+        <div class="grid grid--3" id="home-articles"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ann-title">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Latest announcements</p>
+          <h2 id="ann-title">What is new</h2>
+          <p class="lead">Important updates, new releases and schedule changes are posted here first.</p>
+          <a class="btn btn--secondary" href="pages/announcements.html">All announcements</a>
+        </div>
+        <div id="home-announcements"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div><p class="eyebrow">Our team</p><h2 id="team-title">The people behind the platform</h2></div>
+          <a class="btn btn--ghost" href="pages/team.html">Meet the team →</a>
+        </div>
+        <div class="grid grid--4" id="home-team"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/render.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/pages/home.js" defer></script>
+</body>
+</html>
