@@ -137,8 +137,11 @@
   }
 
   function openPdf(b) {
+    // Fallback only (book has no reader pages yet). Hide the viewer toolbar and sidebar
+    // so it looks like a book, not a document editor. Chrome/Edge honour these flags.
+    var src = D.assetUrl(b.file) + "#toolbar=0&navpanes=0&view=FitH";
     el.stage.innerHTML = '<iframe class="modal__frame" style="height:70vh;background:#fff" src="' +
-      D.esc(D.assetUrl(b.file)) + '" title="' + D.esc(b.title) + '"></iframe>';
+      D.esc(src) + '" title="' + D.esc(b.title) + '"></iframe>';
     el.num.disabled = el.prev.disabled = el.next.disabled = true;
     el.progress.style.width = "100%";
     el.total.textContent = "PDF";
