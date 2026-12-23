@@ -1,11 +1,12 @@
 /* =========================================================
-   digital-books.js — book reader with an open-book (2-page) view.
-   - Desktop/tablet: two pages side by side (left + right), like a real book.
-   - Mobile (max-width 760px): one page at a time.
+   digital-books.js — realistic page-turn book reader.
+   Uses the page-flip library (St.PageFlip, MIT) loaded in digital-books.html.
+   - Wide screens: two pages side by side, pages curl when turned.
+   - Phones (portrait): one page at a time, the library switches automatically.
    - Books with reader pages (images or text) use this reader.
-   - Books with only a PDF (and no pages) fall back to the PDF viewer.
+   - Books with only a PDF (no pages) open in the PDF viewer.
    Controls: prev/next, page jump, progress, zoom, full screen,
-   keyboard arrows (Home/End too), touch swipe, reduced-motion safe.
+   keyboard arrows, Home/End, drag or swipe, reduced-motion safe.
    ========================================================= */
 (function () {
   "use strict";
@@ -16,12 +17,10 @@
   if (!shelf || !viewer) return;
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var mobileMq = window.matchMedia("(max-width: 760px)");
   var books = [];
   var book = null;
-  var index = 0;     // index of the left page (or the only page on mobile)
+  var pageFlip = null;
   var zoom = 1;
-  var busy = false;
 
   var el = {
     title: document.getElementById("reader-title"),
@@ -38,89 +37,104 @@
   };
 
   function pagesOf(b) { return (b && b.pages) || []; }
-  function perView() { return mobileMq.matches ? 1 : 2; }
 
-  /** Snap an index to the start of a spread (even numbers when showing 2 pages). */
-  function snap(n) {
-    return perView() === 2 ? n - (n % 2) : n;
-  }
+  /** One page element, as the page-flip library expects (a child of the book host). */
+  function makePage(p, num) {
+    var page = document.createElement("div");
+    page.className = "page";
+    var inner = document.createElement("div");
+    inner.className = "page__inner";
 
-  function pageInner(p, num) {
-    if (!p) return '<div class="reader__blank" aria-hidden="true"></div>';
-    if (p.type === "image" && p.src) {
-      return '<img src="' + D.esc(D.assetUrl(p.src)) + '" alt="' + D.esc(p.alt || ("Page " + num)) + '" loading="lazy" decoding="async">';
+    if (p && p.type === "image" && p.src) {
+      var img = document.createElement("img");
+      img.src = D.assetUrl(p.src);
+      img.alt = p.alt || ("Page " + num);
+      img.loading = "lazy";
+      img.decoding = "async";
+      inner.appendChild(img);
+    } else if (p && p.type === "text" && p.text) {
+      String(p.text).split(/\n{2,}/).forEach(function (t) {
+        var para = document.createElement("p");
+        para.textContent = t; // textContent: safe against HTML in the data
+        inner.appendChild(para);
+      });
+    } else {
+      var blank = document.createElement("div");
+      blank.className = "reader__blank";
+      blank.textContent = "This page has not been added yet.";
+      inner.appendChild(blank);
     }
-    if (p.type === "text" && p.text) {
-      var paras = String(p.text).split(/\n{2,}/).map(function (t) { return "<p>" + D.esc(t) + "</p>"; }).join("");
-      return '<div class="reader__text">' + paras + "</div>";
-    }
-    return '<div class="reader__blank">This page has not been added yet.</div>';
+
+    var folio = document.createElement("span");
+    folio.className = "page__folio";
+    folio.textContent = String(num);
+    inner.appendChild(folio);
+    page.appendChild(inner);
+    return page;
   }
 
-  /** Build the spread (one or two pages) for the current index. */
-  function spreadHtml() {
-    var pages = pagesOf(book);
-    var n = perView();
-    var left = '<div class="reader__page reader__page--left">' + pageInner(pages[index], index + 1) +
-      '<span class="reader__folio">' + (index + 1) + "</span></div>";
-    if (n === 1) return '<div class="reader__spread reader__spread--single">' + left + "</div>";
-    var rightIdx = index + 1;
-    var right = '<div class="reader__page reader__page--right">' +
-      (rightIdx < pages.length
-        ? pageInner(pages[rightIdx], rightIdx + 1) + '<span class="reader__folio">' + (rightIdx + 1) + "</span>"
-        : '<div class="reader__blank" aria-hidden="true"></div>') +
-      "</div>";
-    return '<div class="reader__spread">' + left + right + "</div>";
-  }
-
-  function updateControls() {
+  function updateControls(index) {
     var total = pagesOf(book).length;
-    var n = perView();
-    var last = Math.min(total, index + n);
-    var shown = n === 2 && index + 1 < total
-      ? (index + 1) + "–" + last
-      : String(index + 1);
     el.num.value = String(index + 1);
     el.num.max = String(total || 1);
-    el.total.textContent = "of " + total + " (showing " + shown + ")";
+    el.total.textContent = "of " + total;
     el.prev.disabled = index <= 0;
-    el.next.disabled = index + n >= total;
-    el.progress.style.width = total ? (last / total) * 100 + "%" : "0%";
+    el.next.disabled = index >= total - 1;
+    el.progress.style.width = total ? ((index + 1) / total) * 100 + "%" : "0%";
   }
 
-  function render(direction, animate) {
-    el.stage.innerHTML = spreadHtml();
-    var spread = el.stage.querySelector(".reader__spread");
-    if (spread) spread.style.setProperty("--zoom", zoom);
-    updateControls();
-    if (!animate || reduceMotion || !spread) return;
-    // Slide-in from the side the reader is moving towards
-    spread.classList.add(direction > 0 ? "is-in-next" : "is-in-prev");
-    void spread.offsetWidth; // force reflow
-    spread.classList.remove("is-in-next", "is-in-prev");
-  }
-
-  /** Turn to a page. Moves by one spread (two pages on wide screens). */
-  function goTo(target, animate) {
-    var total = pagesOf(book).length;
-    if (!total || busy) return;
-    var t = Math.max(0, Math.min(total - 1, snap(target)));
-    if (t === index) return;
-    var dir = t > index ? 1 : -1;
-    index = t;
-    busy = true;
-    var spread = el.stage.querySelector(".reader__spread");
-    if (spread && animate !== false && !reduceMotion) {
-      spread.classList.add(dir > 0 ? "is-out-next" : "is-out-prev");
-      setTimeout(function () { render(dir, true); busy = false; }, 220);
-    } else {
-      render(dir, false);
-      busy = false;
-    }
+  function updateHash(index) {
+    if (!book) return;
     history.replaceState(null, "", "#" + encodeURIComponent(book.id) + "/" + (index + 1));
   }
 
-  function step(dir) { goTo(index + dir * perView()); }
+  /** (Re)build the flip-book. Used when opening a book and when zoom changes. */
+  function buildBook(startIndex) {
+    if (!window.St || !window.St.PageFlip) {
+      el.stage.innerHTML = '<div class="notice notice--warn" style="margin:1rem">The page-turn reader could not load. Check your internet connection and refresh.</div>';
+      return;
+    }
+    if (pageFlip && typeof pageFlip.destroy === "function") {
+      try { pageFlip.destroy(); } catch (e) { /* already gone */ }
+    }
+    pageFlip = null;
+    el.stage.innerHTML = "";
+
+    var host = document.createElement("div");
+    host.className = "flip-host";
+    el.stage.appendChild(host);
+
+    var pages = pagesOf(book);
+    pages.forEach(function (p, i) { host.appendChild(makePage(p, i + 1)); });
+
+    var z = zoom;
+    pageFlip = new window.St.PageFlip(host, {
+      width: 520,
+      height: 700,
+      size: "stretch",
+      minWidth: Math.round(260 * z),
+      maxWidth: Math.round(1000 * z),
+      minHeight: Math.round(360 * z),
+      maxHeight: Math.round(1400 * z),
+      showCover: false,
+      drawShadow: true,
+      maxShadowOpacity: 0.5,
+      flippingTime: reduceMotion ? 1 : 900,
+      usePortrait: true,
+      startPage: Math.max(0, Math.min(pages.length - 1, startIndex || 0)),
+      useMouseEvents: true,
+      swipeDistance: 30,
+      autoSize: true
+    });
+    pageFlip.loadFromHTML(host.querySelectorAll(".page"));
+
+    pageFlip.on("flip", function (e) {
+      updateControls(e.data);
+      updateHash(e.data);
+    });
+    var now = pageFlip.getCurrentPageIndex();
+    updateControls(now);
+  }
 
   function openPdf(b) {
     el.stage.innerHTML = '<iframe class="modal__frame" style="height:70vh;background:#fff" src="' +
@@ -150,9 +164,8 @@
       el.total.textContent = "of 0";
       return;
     }
-    index = snap(Math.max(0, (parseInt(pageNo, 10) || 1) - 1));
-    if (index >= pagesOf(book).length) index = 0;
-    render(1, false);
+    var start = Math.max(0, (parseInt(pageNo, 10) || 1) - 1);
+    buildBook(start < pagesOf(book).length ? start : 0);
     viewer.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
   }
 
@@ -182,21 +195,21 @@
     if (btn) openBook(btn.dataset.open, 1);
   });
 
-  el.prev.addEventListener("click", function () { step(-1); });
-  el.next.addEventListener("click", function () { step(1); });
+  el.prev.addEventListener("click", function () { if (pageFlip) pageFlip.flipPrev(); });
+  el.next.addEventListener("click", function () { if (pageFlip) pageFlip.flipNext(); });
   el.num.addEventListener("change", function () {
     var n = parseInt(el.num.value, 10);
-    if (!isNaN(n)) goTo(n - 1);
-    el.num.value = String(index + 1);
+    if (pageFlip && !isNaN(n)) pageFlip.turnToPage(Math.max(0, Math.min(pagesOf(book).length - 1, n - 1)));
+    el.num.value = String(pageFlip ? pageFlip.getCurrentPageIndex() + 1 : 1);
   });
 
   function setZoom(z) {
-    zoom = Math.max(0.8, Math.min(1.8, z));
-    var spread = el.stage.querySelector(".reader__spread");
-    if (spread) spread.style.setProperty("--zoom", zoom);
+    zoom = Math.max(0.8, Math.min(1.8, Math.round(z * 10) / 10));
+    if (!book || !pageFlip) return;
+    buildBook(pageFlip.getCurrentPageIndex());
   }
-  el.zoomIn.addEventListener("click", function () { setZoom(zoom + 0.1); });
-  el.zoomOut.addEventListener("click", function () { setZoom(zoom - 0.1); });
+  el.zoomIn.addEventListener("click", function () { setZoom(zoom + 0.2); });
+  el.zoomOut.addEventListener("click", function () { setZoom(zoom - 0.2); });
 
   el.full.addEventListener("click", function () {
     if (document.fullscreenElement) {
@@ -206,32 +219,19 @@
     }
   });
 
-  document.addEventListener("keydown", function (e) {
-    if (viewer.hidden) return;
-    var tag = (document.activeElement && document.activeElement.tagName) || "";
-    if (tag === "INPUT" || tag === "TEXTAREA") return;
-    var total = pagesOf(book).length;
-    if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); step(1); }
-    if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); step(-1); }
-    if (e.key === "Home") { e.preventDefault(); goTo(0); }
-    if (e.key === "End") { e.preventDefault(); goTo(total - 1); }
+  // Keep the book sized correctly when entering or leaving full screen
+  document.addEventListener("fullscreenchange", function () {
+    if (pageFlip && typeof pageFlip.update === "function") pageFlip.update();
   });
 
-  // Touch swipe on the page area
-  var startX = null;
-  el.stage.addEventListener("touchstart", function (e) { startX = e.touches[0].clientX; }, { passive: true });
-  el.stage.addEventListener("touchend", function (e) {
-    if (startX === null) return;
-    var dx = e.changedTouches[0].clientX - startX;
-    if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
-    startX = null;
-  }, { passive: true });
-
-  // Re-layout when the screen crosses the mobile breakpoint
-  mobileMq.addEventListener("change", function () {
-    if (!book || viewer.hidden || !pagesOf(book).length) return;
-    index = snap(index);
-    render(1, false);
+  document.addEventListener("keydown", function (e) {
+    if (viewer.hidden || !pageFlip) return;
+    var tag = (document.activeElement && document.activeElement.tagName) || "";
+    if (tag === "INPUT" || tag === "TEXTAREA") return;
+    if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); pageFlip.flipNext(); }
+    if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); pageFlip.flipPrev(); }
+    if (e.key === "Home") { e.preventDefault(); pageFlip.turnToPage(0); }
+    if (e.key === "End") { e.preventDefault(); pageFlip.turnToPage(pagesOf(book).length - 1); }
   });
 
   // Load data, then open a book from the URL hash (e.g. #book-id/3)
