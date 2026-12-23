@@ -1022,3 +1022,115 @@
     animation: none !important;
   }
 }
+
+/* ---------- Open-book spread (2 pages side by side) ---------- */
+.reader__spread {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(1100px, 100%);
+  margin-inline: auto;
+  background: #FFFDF8;
+  border-radius: 6px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+  transition: transform var(--dur-slow) var(--ease-out), opacity var(--dur-slow) var(--ease-out);
+  --zoom: 1;
+}
+
+.reader__spread--single {
+  grid-template-columns: 1fr;
+  width: min(620px, 100%);
+}
+
+.reader__spread .reader__page {
+  position: relative;
+  width: auto;
+  min-height: 0;
+  max-height: 72vh;
+  overflow: auto;
+  padding: clamp(var(--space-4), 3vw, var(--space-6));
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  color: var(--navy-900);
+}
+
+.reader__page--left::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 28px;
+  pointer-events: none;
+  background: linear-gradient(to left, rgba(11, 27, 51, 0.18), transparent);
+}
+
+.reader__page--right::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  pointer-events: none;
+  background: linear-gradient(to right, rgba(11, 27, 51, 0.12), transparent);
+}
+
+.reader__spread .reader__page img {
+  width: 100%;
+  height: auto;
+  max-height: calc(72vh - 2 * var(--space-4));
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+.reader__text {
+  font-family: var(--font-display);
+  font-size: calc(1rem * var(--zoom, 1));
+  line-height: 1.75;
+}
+
+.reader__blank {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+  text-align: center;
+}
+
+.reader__folio {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.reader__page--right .reader__folio {
+  left: auto;
+  right: 14px;
+  transform: none;
+}
+
+.reader__spread.is-out-next { opacity: 0; transform: translateX(-24px); }
+.reader__spread.is-out-prev { opacity: 0; transform: translateX(24px); }
+.reader__spread.is-in-next { opacity: 0; transform: translateX(24px); transition: none; }
+.reader__spread.is-in-prev { opacity: 0; transform: translateX(-24px); transition: none; }
+
+@media (max-width: 760px) {
+  .reader__spread {
+    grid-template-columns: 1fr;
+  }
+  .reader__page--right {
+    display: none;
+  }
+  .reader__page--left::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reader__spread { transition: none !important; }
+}
