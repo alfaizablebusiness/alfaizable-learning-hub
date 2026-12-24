@@ -70,23 +70,15 @@
     });
   }
 
-  function logoSvg() {
-    // Simple mark: royal-blue book shape with green and yellow accents
-    return (
-      '<svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">' +
-      '<rect width="40" height="40" rx="9" fill="#1456C0"/>' +
-      '<path d="M9 12.5c4.2-1.6 8.1-1.2 11 .9 2.9-2.1 6.8-2.5 11-.9v16c-4.2-1.6-8.1-1.2-11 .9-2.9-2.1-6.8-2.5-11-.9z" fill="#FFFFFF"/>' +
-      '<path d="M20 13.4v15.9" stroke="#1456C0" stroke-width="1.4"/>' +
-      '<circle cx="31" cy="9" r="3.2" fill="#20B832"/>' +
-      '<circle cx="9.5" cy="31" r="2.2" fill="#F5C52B"/>' +
-      "</svg>"
-    );
+  function logoImg() {
+    // Real brand logo (transparent PNG). Served from assets/images.
+    return '<img class="brand__mark" src="' + ROOT + 'assets/images/logo.png" alt="" width="40" height="40" decoding="async">';
   }
 
   function brandHtml() {
     return (
       '<a class="brand" href="' + ROOT + 'index.html" aria-label="ALFAIZABLE Business home">' +
-      logoSvg() +
+      logoImg() +
       '<span class="brand__text"><span class="brand__name">ALFAIZABLE</span>' +
       '<span class="brand__sub">Business · Learning Hub</span></span></a>'
     );
