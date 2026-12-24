@@ -1,6 +1,6 @@
 /* =========================================================
-   contact.js — contact details from site.json (never invented),
-   social links (hidden when empty), and a validated contact form.
+   contact.js — email and Instagram cards from site.json (never invented),
+   a copy-address button, and a validated contact form.
    The form opens the visitor's mail app only when a real email is set.
    ========================================================= */
 (function () {
@@ -13,34 +13,46 @@
   var status = document.getElementById("form-status");
   if (!info) return;
 
-  // Only the email is shown on the Contact page.
-  var labels = { email: "Email" };
+  var ICON_MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>';
+  var ICON_IG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>';
 
-  function renderContact(c) {
-    var rows = Object.keys(labels).map(function (k) {
-      var v = c[k];
-      var value = v
-        ? (k === "email" ? '<a href="mailto:' + D.esc(v) + '">' + D.esc(v) + "</a>" :
-           k === "website" ? '<a href="' + D.esc(v) + '" target="_blank" rel="noopener">' + D.esc(v) + "</a>" :
-           D.esc(v))
-        : '<span style="color:var(--color-muted)">To be provided</span>';
-      return "<div><dt>" + labels[k] + "</dt><dd>" + value + "</dd></div>";
-    }).join("");
-    info.innerHTML = "<dl>" + rows + "</dl>";
-    return c.email;
-  }
-
-  // Instagram is the only social channel shown on this page.
-  function renderSocial(s) {
-    if (!social) return;
-    if (!s.instagram) {
-      social.innerHTML = '<span style="color:var(--color-muted);font-size:var(--fs-sm)">Instagram profile will be added when available.</span>';
-      return;
+  function emailCard(email) {
+    if (!email) {
+      return '<article class="ct-card"><div class="ct-ico">' + ICON_MAIL + '</div><p class="ct-label">Email</p>' +
+        '<p class="ct-value ct-note-empty">To be provided</p></article>';
     }
-    var handle = "@" + String(s.instagram).replace(/\/+$/, "").split("/").pop();
-    social.innerHTML = '<a class="btn btn--secondary" href="' + D.esc(s.instagram) + '" target="_blank" rel="noopener">' +
-      "Instagram: " + D.esc(handle) + "</a>";
+    return '<article class="ct-card"><div class="ct-ico">' + ICON_MAIL + '</div><p class="ct-label">Email</p>' +
+      '<p class="ct-value">' + D.esc(email) + '</p>' +
+      '<div class="ct-actions"><a class="ct-btn" href="mailto:' + D.esc(email) + '">Send email</a>' +
+      '<button type="button" class="ct-btn ct-btn--ghost" id="copy-email" data-email="' + D.esc(email) + '">Copy address</button></div></article>';
   }
+
+  function instagramCard(url) {
+    if (!url) {
+      return '<article class="ct-card ct-card--ig"><div class="ct-ico">' + ICON_IG + '</div><p class="ct-label">Instagram</p>' +
+        '<p class="ct-value">Profile will be added soon</p></article>';
+    }
+    var handle = "@" + String(url).replace(/\/+$/, "").split("/").pop();
+    return '<article class="ct-card ct-card--ig"><div class="ct-ico">' + ICON_IG + '</div><p class="ct-label">Instagram</p>' +
+      '<p class="ct-value">' + D.esc(handle) + '</p>' +
+      '<div class="ct-actions"><a class="ct-btn" href="' + D.esc(url) + '" target="_blank" rel="noopener">Follow on Instagram</a></div></article>';
+  }
+
+  // Copy button (event delegation, so it works after rendering)
+  info.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("#copy-email");
+    if (!btn) return;
+    var text = btn.getAttribute("data-email");
+    var done = function () {
+      btn.textContent = "Copied!";
+      setTimeout(function () { btn.textContent = "Copy address"; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { window.prompt("Copy this address:", text); });
+    } else {
+      window.prompt("Copy this address:", text);
+    }
+  });
 
   function setStatus(msg, ok) {
     if (!status) return;
@@ -68,8 +80,11 @@
   }
 
   D.loadJSON("site.json").then(function (site) {
-    contactEmail = renderContact(site.contact || {});
-    renderSocial(site.social || {});
+    var c = site.contact || {};
+    var s = site.social || {};
+    contactEmail = c.email || null;
+    info.innerHTML = emailCard(contactEmail);
+    social.innerHTML = instagramCard(s.instagram);
   }).catch(function (err) {
     D.showError(info, "Contact details could not be loaded. " + err.message);
   });

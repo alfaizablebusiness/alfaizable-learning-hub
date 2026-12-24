@@ -9,35 +9,93 @@
   <meta name="theme-color" content="#1456C0">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | ALFAIZABLE Learning Hub</title>
-  <meta name="description" content="Contact ALFAIZABLE Business and find our social channels.">
+  <meta name="description" content="Contact ALFAIZABLE Business by email or on Instagram.">
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/components.css">
   <link rel="stylesheet" href="../css/pages.css">
+  <style>
+    .ct-hero { background: linear-gradient(135deg, var(--navy-900) 0%, var(--royal-700) 55%, var(--royal-600) 100%); color: #fff; padding: var(--space-9) 0 var(--space-8); position: relative; overflow: hidden; }
+    .ct-wrap { width: min(1120px, 92%); margin-inline: auto; position: relative; z-index: 1; }
+    .ct-blob { position: absolute; border-radius: 50%; filter: blur(42px); opacity: .38; animation: ct-float 14s ease-in-out infinite; pointer-events: none; }
+    .ct-blob--a { width: 380px; height: 380px; background: var(--green-600); right: -90px; top: -130px; }
+    .ct-blob--b { width: 300px; height: 300px; background: #F5C52B; left: -110px; bottom: -150px; animation-delay: -6s; }
+    @keyframes ct-float { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(22px, -18px); } }
+    @keyframes ct-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .ct-eyebrow { font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: #F5C52B; font-weight: 700; margin: 0 0 10px; }
+    .ct-title { font-family: var(--font-display); font-size: var(--fs-3xl); line-height: 1.1; margin: 0 0 14px; color: #fff; }
+    .ct-lead { font-size: var(--fs-md); color: #DCE7FA; max-width: 580px; margin: 0; }
+    .ct-hero .ct-wrap { animation: ct-up .7s ease both; }
+
+    .ct-body { background: #F7F8FA; padding: var(--space-8) 0 var(--space-9); }
+    .ct-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
+    @media (min-width: 900px) { .ct-grid { grid-template-columns: 5fr 7fr; align-items: start; } }
+
+    .ct-cards { display: grid; gap: var(--space-4); }
+    .ct-card { background: #fff; border-radius: var(--radius-lg); padding: var(--space-5); box-shadow: var(--shadow-md); border: 1px solid #E6EAF2; transition: transform .25s ease, box-shadow .25s ease; animation: ct-up .6s ease both; }
+    .ct-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .ct-card:nth-child(2) { animation-delay: .1s; }
+    .ct-ico { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--royal-100); color: var(--royal-600); margin-bottom: 14px; }
+    .ct-ico svg { width: 22px; height: 22px; }
+    .ct-label { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .12em; color: var(--color-muted); font-weight: 700; margin: 0 0 4px; }
+    .ct-value { font-size: var(--fs-md); font-weight: 600; color: var(--navy-900); word-break: break-word; margin: 0 0 14px; }
+    .ct-note-empty { color: var(--color-muted); font-weight: 400; font-size: var(--fs-sm); }
+    .ct-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .ct-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; font: inherit; font-weight: 600; font-size: var(--fs-sm); text-decoration: none; border: 0; cursor: pointer; background: var(--royal-600); color: #fff; transition: transform .2s ease, background .2s ease; }
+    .ct-btn:hover { transform: translateY(-2px); background: var(--royal-700); }
+    .ct-btn--ghost { background: var(--royal-100); color: var(--royal-700); }
+    .ct-btn--ghost:hover { background: #D6E4F8; }
+    .ct-card--ig { background: linear-gradient(135deg, var(--royal-600), var(--green-600)); color: #fff; border: 0; }
+    .ct-card--ig .ct-label { color: #DDF5E2; }
+    .ct-card--ig .ct-value { color: #fff; }
+    .ct-card--ig .ct-ico { background: rgba(255, 255, 255, .18); color: #fff; }
+    .ct-card--ig .ct-btn { background: #fff; color: var(--royal-700); }
+    .ct-card--ig .ct-btn:hover { background: #F2F6FF; }
+
+    .ct-form-card { background: #fff; border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-lg); border: 1px solid #E6EAF2; animation: ct-up .7s ease .15s both; }
+    .ct-form-card h2 { font-family: var(--font-display); font-size: var(--fs-2xl); margin: 0 0 6px; color: var(--navy-900); }
+    .ct-form-sub { color: var(--color-muted); margin: 0 0 var(--space-5); }
+    .ct-field { margin-bottom: var(--space-4); }
+    .ct-field label { display: block; font-weight: 600; font-size: var(--fs-sm); color: var(--navy-700); margin-bottom: 6px; }
+    .ct-field input, .ct-field textarea { width: 100%; font: inherit; font-size: var(--fs-base); padding: 12px 14px; border: 1.5px solid #D5DCE8; border-radius: var(--radius-md); background: #FBFCFE; transition: border-color .2s ease, box-shadow .2s ease, background .2s ease; }
+    .ct-field textarea { min-height: 150px; resize: vertical; }
+    .ct-field input:focus, .ct-field textarea:focus { outline: none; border-color: var(--royal-600); background: #fff; box-shadow: 0 0 0 4px rgba(20, 86, 192, .14); }
+    .ct-submit { width: 100%; justify-content: center; padding: 14px 18px; font-size: var(--fs-base); }
+    .ct-status { min-height: 1.4em; margin: 12px 0 0; font-size: var(--fs-sm); }
+
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body data-root="../" data-page="contact">
   <div id="site-header"></div>
   <main id="main">
-    <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">Contact</p>
-        <h1>Get in touch</h1>
-        <p class="lead">Send a message or use the details below. Contact information appears only once it has been confirmed.</p>
+    <section class="ct-hero">
+      <div class="ct-blob ct-blob--a" aria-hidden="true"></div>
+      <div class="ct-blob ct-blob--b" aria-hidden="true"></div>
+      <div class="ct-wrap">
+        <p class="ct-eyebrow">Contact</p>
+        <h1 class="ct-title">Let's talk</h1>
+        <p class="ct-lead">Send us a message, or reach out directly by email or on Instagram.</p>
       </div>
     </section>
-    <section class="section">
-      <div class="container contact-layout">
-        <div class="contact-info" id="contact-info" aria-live="polite"></div>
-        <div>
-          <form id="contact-form" class="card" style="padding:var(--space-5);box-shadow:var(--shadow-sm)" novalidate>
-            <div class="field"><label for="fullName">Full name</label><input class="input" id="fullName" name="fullName" autocomplete="name" required></div>
-            <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" autocomplete="email" required></div>
-            <div class="field"><label for="message">Message</label><textarea class="textarea" id="message" name="message" required></textarea></div>
-            <button class="btn btn--primary" type="submit">Send message</button>
-            <p class="form-status" id="form-status" role="status"></p>
+
+    <section class="ct-body">
+      <div class="ct-wrap ct-grid">
+        <aside>
+          <div id="contact-info" class="ct-cards" aria-live="polite"></div>
+          <div id="social-links" class="ct-cards" style="margin-top: var(--space-4)"></div>
+        </aside>
+
+        <div class="ct-form-card">
+          <h2>Send a message</h2>
+          <p class="ct-form-sub">Fill in the form and your email app will open with your message ready to send.</p>
+          <form id="contact-form" novalidate>
+            <div class="ct-field"><label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required></div>
+            <div class="ct-field"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="ct-field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+            <button class="ct-btn ct-submit" type="submit">Send message</button>
+            <p class="ct-status" id="form-status" role="status"></p>
           </form>
-          <h2 style="font-size:var(--fs-lg);margin-top:var(--space-6)">Follow us</h2>
-          <div class="btn-row" id="social-links"></div>
         </div>
       </div>
     </section>
