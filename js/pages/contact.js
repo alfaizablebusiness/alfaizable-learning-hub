@@ -13,12 +13,8 @@
   var status = document.getElementById("form-status");
   if (!info) return;
 
-  var labels = {
-    address: "Address", phone: "Phone", email: "Email", whatsapp: "WhatsApp", website: "Website"
-  };
-  var socialLabels = {
-    facebook: "Facebook", instagram: "Instagram", youtube: "YouTube", linkedin: "LinkedIn", x: "X", tiktok: "TikTok"
-  };
+  // Only the email is shown on the Contact page.
+  var labels = { email: "Email" };
 
   function renderContact(c) {
     var rows = Object.keys(labels).map(function (k) {
@@ -34,14 +30,16 @@
     return c.email;
   }
 
+  // Instagram is the only social channel shown on this page.
   function renderSocial(s) {
     if (!social) return;
-    var links = Object.keys(socialLabels).filter(function (k) { return s[k]; }).map(function (k) {
-      return '<a class="btn btn--secondary btn--small" href="' + D.esc(s[k]) + '" target="_blank" rel="noopener">' + socialLabels[k] + "</a>";
-    });
-    social.innerHTML = links.length
-      ? links.join("")
-      : '<span style="color:var(--color-muted);font-size:var(--fs-sm)">Social profile links will be added when available.</span>';
+    if (!s.instagram) {
+      social.innerHTML = '<span style="color:var(--color-muted);font-size:var(--fs-sm)">Instagram profile will be added when available.</span>';
+      return;
+    }
+    var handle = "@" + String(s.instagram).replace(/\/+$/, "").split("/").pop();
+    social.innerHTML = '<a class="btn btn--secondary" href="' + D.esc(s.instagram) + '" target="_blank" rel="noopener">' +
+      "Instagram: " + D.esc(handle) + "</a>";
   }
 
   function setStatus(msg, ok) {
