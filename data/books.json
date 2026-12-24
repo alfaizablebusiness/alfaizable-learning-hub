@@ -1,3 +1,215 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-t6861",
+      "title": "How to Start a Business: A Step-by-Step Worldwide Guide",
+      "file": "assets/books/how_to_start_a_business-2.pdf",
+      "pages": [],
+      "published": true,
+      "_note": "Rebuilt entry. Keep your original item from your live data/books.json if it differs."
+    },
+    {
+      "id": "item-taah3",
+      "title": "Business Calculations Handbook: 42 Formulas with Solved Examples",
+      "file": "assets/books/business_calculations_handbook.pdf",
+      "pages": [],
+      "published": true,
+      "_note": "Rebuilt entry. Keep your original item from your live data/books.json if it differs."
+    },
+    {
+      "id": "item-book-fundamentals-of-business",
+      "title": "The Fundamentals of Business",
+      "author": "Baitulhassan Shaikh",
+      "description": "A practical introduction to value, money, operations and customers. Ten pages with chapters, examples and worked calculations.",
+      "category": "Business Fundamentals",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "cover": "assets/books/the-fundamentals-of-business-cover.jpg",
+      "file": "assets/books/the-fundamentals-of-business.pdf",
+      "pages": [
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-001.jpg",
+          "alt": "Page 1 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-002.jpg",
+          "alt": "Page 2 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-003.jpg",
+          "alt": "Page 3 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-004.jpg",
+          "alt": "Page 4 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-005.jpg",
+          "alt": "Page 5 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-006.jpg",
+          "alt": "Page 6 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-007.jpg",
+          "alt": "Page 7 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-008.jpg",
+          "alt": "Page 8 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-009.jpg",
+          "alt": "Page 9 of The Fundamentals of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-fundamentals-of-business/page-010.jpg",
+          "alt": "Page 10 of The Fundamentals of Business"
+        }
+      ],
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-book-young-entrepreneurs-guide",
+      "title": "The Young Entrepreneur's Guide",
+      "author": "Baitulhassan Shaikh",
+      "description": "How a young person can turn an idea into a small, tested business. Ten pages with chapters, examples and worked calculations.",
+      "category": "Entrepreneurship",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "cover": "assets/books/the-young-entrepreneurs-guide-cover.jpg",
+      "file": "assets/books/the-young-entrepreneurs-guide.pdf",
+      "pages": [
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-001.jpg",
+          "alt": "Page 1 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-002.jpg",
+          "alt": "Page 2 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-003.jpg",
+          "alt": "Page 3 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-004.jpg",
+          "alt": "Page 4 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-005.jpg",
+          "alt": "Page 5 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-006.jpg",
+          "alt": "Page 6 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-007.jpg",
+          "alt": "Page 7 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-008.jpg",
+          "alt": "Page 8 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-009.jpg",
+          "alt": "Page 9 of The Young Entrepreneur's Guide"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-young-entrepreneurs-guide/page-010.jpg",
+          "alt": "Page 10 of The Young Entrepreneur's Guide"
+        }
+      ],
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-book-ai-and-the-future-of-business",
+      "title": "AI and the Future of Business",
+      "author": "Baitulhassan Shaikh",
+      "description": "How artificial intelligence is changing business, and how to use it wisely. Ten pages with chapters, examples and worked calculations.",
+      "category": "Artificial Intelligence",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "cover": "assets/books/ai-and-the-future-of-business-cover.jpg",
+      "file": "assets/books/ai-and-the-future-of-business.pdf",
+      "pages": [
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-001.jpg",
+          "alt": "Page 1 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-002.jpg",
+          "alt": "Page 2 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-003.jpg",
+          "alt": "Page 3 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-004.jpg",
+          "alt": "Page 4 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-005.jpg",
+          "alt": "Page 5 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-006.jpg",
+          "alt": "Page 6 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-007.jpg",
+          "alt": "Page 7 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-008.jpg",
+          "alt": "Page 8 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-009.jpg",
+          "alt": "Page 9 of AI and the Future of Business"
+        },
+        {
+          "type": "image",
+          "src": "assets/books/item-book-ai-and-the-future-of-business/page-010.jpg",
+          "alt": "Page 10 of AI and the Future of Business"
+        }
+      ],
+      "featured": true,
+      "published": true
+    }
+  ]
 }

@@ -1,3 +1,1104 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-subject-business",
+      "title": "Business",
+      "description": "Learn how businesses create value, earn revenue, manage costs and make decisions. This subject builds the foundation for every other business topic on the platform.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-business-basics",
+          "title": "Business Basics",
+          "modules": [
+            {
+              "id": "module-business-basics-1",
+              "title": "How a business works",
+              "lessons": [
+                {
+                  "id": "lesson-business-what-makes-it-work",
+                  "title": "What makes a business work",
+                  "summary": "The purpose, offer, people and customers that every business needs.",
+                  "body": "Every business, from a single street stall to a large company, rests on four pillars: a clear purpose, an offer that people value, the people who make it happen, and customers who pay for it. When one pillar is weak, the whole business feels the strain.\n\nConsider a repair shop for mobile phones. Its purpose is to help people keep working devices. Its offer is quick, reliable repairs. Its people are technicians and a front-desk staff member. Its customers are local phone owners. If the repairs are slow, customers leave, and the purpose is no longer served.",
+                  "notes": "Write one sentence that names the purpose, offer and customer of a business you know well.",
+                  "quiz": [
+                    {
+                      "question": "Which of these is NOT one of the four pillars named in this lesson?",
+                      "options": [
+                        "Purpose",
+                        "Customers",
+                        "Advertising budget"
+                      ],
+                      "answer": 2
+                    },
+                    {
+                      "question": "In the repair shop example, who are the customers?",
+                      "options": [
+                        "The technicians",
+                        "Local phone owners",
+                        "The landlord"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-business-value-revenue",
+                  "title": "Value, customers and revenue",
+                  "summary": "How businesses create value and turn it into revenue.",
+                  "body": "Customers pay for value, which is the benefit they receive compared with the total cost they pay. The total cost includes the price, the time spent buying and any risk the customer feels. A business earns revenue when customers judge the value to be worth the price.\n\nRevenue is calculated as price multiplied by the number of units sold. If a bakery sells 200 loaves at 50 each, its revenue for the period is 200 &times; 50 = 10,000. Revenue alone does not show whether the business is healthy, because costs must also be paid.",
+                  "notes": "Revenue is the top line; profit is what remains after costs.",
+                  "quiz": [
+                    {
+                      "question": "What is revenue?",
+                      "options": [
+                        "Money left after all costs",
+                        "Money received from sales",
+                        "Money owed to suppliers"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "A shop sells 40 items at 25 each. What is its revenue?",
+                      "options": [
+                        "65",
+                        "1,000",
+                        "100"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "module-business-basics-2",
+              "title": "Costs and profit",
+              "lessons": [
+                {
+                  "id": "lesson-business-costs-profit",
+                  "title": "Costs and profit in practice",
+                  "summary": "The difference between fixed and variable costs, and how profit is measured.",
+                  "body": "Costs are the amounts spent to run a business. Fixed costs, such as rent and insurance, stay the same whatever the sales level. Variable costs, such as ingredients and packaging, rise with each unit sold.\n\nProfit is revenue minus all costs. A business that sells 1,000 items at 30 each, with variable costs of 18 per item and fixed costs of 6,000, earns revenue of 30,000, variable costs of 18,000 and fixed costs of 6,000. Profit is 30,000 &minus; 18,000 &minus; 6,000 = 6,000.",
+                  "notes": "Always separate fixed costs from variable costs before making pricing decisions.",
+                  "quiz": [
+                    {
+                      "question": "Which cost is a variable cost?",
+                      "options": [
+                        "Rent",
+                        "Packaging for each item",
+                        "Annual insurance"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Revenue is 30,000, variable costs are 18,000 and fixed costs are 6,000. What is the profit?",
+                      "options": [
+                        "6,000",
+                        "24,000",
+                        "12,000"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-business-decisions",
+          "title": "Business Decisions",
+          "modules": [
+            {
+              "id": "module-business-decisions-1",
+              "title": "Deciding with information",
+              "lessons": [
+                {
+                  "id": "lesson-business-decisions-information",
+                  "title": "Making decisions with information",
+                  "summary": "A simple process for turning facts into good business decisions.",
+                  "body": "Good decisions follow a clear sequence: define the problem, gather relevant facts, list realistic options, consider the likely results, and choose one option to test. Decisions made without facts often depend on opinion and mood.\n\nSuppose a cafe wants to add a new drink. It checks whether customers ask for it, estimates the cost to make it, and tests it for one week on a small scale. The decision is then made from evidence instead of guesswork.",
+                  "notes": "Test important decisions on a small scale before committing large amounts of money.",
+                  "quiz": [
+                    {
+                      "question": "What is the first step in a good decision process?",
+                      "options": [
+                        "Choose an option",
+                        "Define the problem",
+                        "Buy equipment"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Why test a decision on a small scale?",
+                      "options": [
+                        "To avoid making any decision",
+                        "To reduce the risk of a costly mistake",
+                        "To make the decision slower"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-business-records",
+                  "title": "Reading simple business records",
+                  "summary": "Using a basic record of sales and costs to understand performance.",
+                  "body": "A simple weekly record of sales, costs and cash in hand is one of the most useful tools a small business can have. Writing the figures down each day makes patterns visible.\n\nIf sales rise for three weeks but cash in hand falls, the business may be selling on credit, buying too much stock or paying costs late. Records reveal the cause so that action can be taken.",
+                  "notes": "A record is useful only if it is updated regularly.",
+                  "quiz": [
+                    {
+                      "question": "What does a rise in sales with falling cash in hand suggest?",
+                      "options": [
+                        "Everything is perfect",
+                        "There may be a timing or spending issue",
+                        "Sales are not being recorded"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Why keep simple records?",
+                      "options": [
+                        "They show patterns and help explain results",
+                        "They replace the need for customers",
+                        "They remove all costs"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-subject-mathematics",
+      "title": "Mathematics",
+      "description": "Build the number skills that business relies on every day: percentages, ratios, averages, margins and break-even calculations. Each lesson uses realistic examples so the methods are easy to apply.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-math-number-skills",
+          "title": "Number Skills for Business",
+          "modules": [
+            {
+              "id": "module-math-number-skills-1",
+              "title": "Percentages and ratios",
+              "lessons": [
+                {
+                  "id": "lesson-math-percentages",
+                  "title": "Percentages in everyday business",
+                  "summary": "Finding percentages of amounts, discounts and percentage changes.",
+                  "body": "A percentage is a number out of 100. To find a percentage of an amount, convert the percentage to a decimal and multiply. For example, 15% of 800 is 0.15 &times; 800 = 120.\n\nTo find a percentage change, subtract the old value from the new value, divide by the old value and multiply by 100. A price that rises from 250 to 275 has changed by 25 &divide; 250 &times; 100 = 10%.",
+                  "notes": "Convert percentages to decimals by dividing by 100 before multiplying.",
+                  "quiz": [
+                    {
+                      "question": "What is 15% of 800?",
+                      "options": [
+                        "12",
+                        "120",
+                        "1,200"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "A price rises from 250 to 275. What is the percentage increase?",
+                      "options": [
+                        "5%",
+                        "10%",
+                        "25%"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-math-ratios",
+                  "title": "Ratios and sharing amounts",
+                  "summary": "Dividing a total in a given ratio.",
+                  "body": "A ratio compares quantities. The ratio 3 : 1 means three parts of one quantity for every one part of another. To share a total, add the parts, find the value of one part and multiply.\n\nFor 1,200 g of cake mix in the ratio 3 : 1, there are 4 parts in total. Each part is 300 g. So 900 g is flour and 300 g is sugar.",
+                  "notes": "Always add the parts first, then divide the total.",
+                  "quiz": [
+                    {
+                      "question": "In a ratio of 3 : 1, how many parts are there in total?",
+                      "options": [
+                        "3",
+                        "4",
+                        "1"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "A total of 1,200 g is shared in the ratio 3 : 1. How much is the larger share?",
+                      "options": [
+                        "300 g",
+                        "600 g",
+                        "900 g"
+                      ],
+                      "answer": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "module-math-number-skills-2",
+              "title": "Averages and comparisons",
+              "lessons": [
+                {
+                  "id": "lesson-math-averages",
+                  "title": "Averages and fair comparisons",
+                  "summary": "Using averages to summarise sales and compare options fairly.",
+                  "body": "An average is the total of a set of values divided by the number of values. Monthly sales of 4,200, 3,800 and 4,600 have a total of 12,600, so the average monthly sales are 12,600 &divide; 3 = 4,200.\n\nCompare prices per unit rather than total prices. A 500 g pack costing 90 gives 18 per 100 g, while a 750 g pack costing 120 gives 16 per 100 g. The larger pack is the better value.",
+                  "notes": "Compare like with like: the same unit, the same period and the same quality.",
+                  "quiz": [
+                    {
+                      "question": "Monthly sales are 4,200, 3,800 and 4,600. What is the average?",
+                      "options": [
+                        "4,000",
+                        "4,200",
+                        "12,600"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Which pack is better value: 500 g for 90, or 750 g for 120?",
+                      "options": [
+                        "The 500 g pack",
+                        "The 750 g pack",
+                        "They are the same"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-math-decisions",
+          "title": "Calculations That Guide Decisions",
+          "modules": [
+            {
+              "id": "module-math-decisions-1",
+              "title": "Profit and pricing",
+              "lessons": [
+                {
+                  "id": "lesson-math-profit-margin-markup",
+                  "title": "Profit, margin and markup",
+                  "summary": "The difference between markup and margin, and when to use each.",
+                  "body": "Markup measures profit as a percentage of cost. Margin measures profit as a percentage of the selling price. Both use the same profit amount, but they are divided by different numbers.\n\nAn item that costs 80 and sells for 100 has a profit of 20. Its markup is 20 &divide; 80 &times; 100 = 25%. Its margin is 20 &divide; 100 &times; 100 = 20%.",
+                  "notes": "Margin is always smaller than markup when the selling price is above the cost.",
+                  "quiz": [
+                    {
+                      "question": "An item costs 80 and sells for 100. What is its margin?",
+                      "options": [
+                        "25%",
+                        "20%",
+                        "80%"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Which measure divides profit by the cost?",
+                      "options": [
+                        "Margin",
+                        "Markup",
+                        "Revenue"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-math-breakeven",
+                  "title": "Break-even and planning",
+                  "summary": "Finding how many units a business must sell to cover its costs.",
+                  "body": "The break-even point is the number of units at which revenue equals total costs. Each unit contributes its price minus its variable cost toward fixed costs. Divide the fixed costs by that contribution.\n\nIf fixed costs are 30,000, the price is 150 and the variable cost is 60, each unit contributes 90. Break-even is 30,000 &divide; 90 = 333.3, so the business must sell 334 units to cover its costs.",
+                  "notes": "Round up the break-even result, because you cannot sell a fraction of a unit.",
+                  "quiz": [
+                    {
+                      "question": "Fixed costs are 18,000 and each unit contributes 60. What is the break-even number of units?",
+                      "options": [
+                        "180",
+                        "300",
+                        "3,000"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Why round the break-even result up?",
+                      "options": [
+                        "Because you cannot sell part of a unit",
+                        "Because rounding is always required",
+                        "Because costs increase"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-subject-artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "description": "Understand what artificial intelligence is, how systems learn from data, and how businesses can use AI with care. The lessons focus on clear concepts and practical judgement rather than technical jargon.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-ai-understanding",
+          "title": "Understanding AI",
+          "modules": [
+            {
+              "id": "module-ai-understanding-1",
+              "title": "What AI is",
+              "lessons": [
+                {
+                  "id": "lesson-ai-what-it-is",
+                  "title": "What AI is and what it is not",
+                  "summary": "A clear definition of AI and the difference between narrow and general AI.",
+                  "body": "Artificial intelligence refers to computer systems that perform tasks which normally require human intelligence, such as recognising images, understanding language or predicting outcomes. Most AI in use today is narrow, meaning it is built for specific tasks.\n\nGeneral AI, a system able to handle any intellectual task as well as a person, is still a research goal. A tool that writes summaries or recommends products is narrow AI, even if it appears very capable.",
+                  "notes": "Be cautious of claims that a tool understands things the way people do.",
+                  "quiz": [
+                    {
+                      "question": "What is narrow AI?",
+                      "options": [
+                        "AI that is designed for specific tasks",
+                        "AI that can do anything a person can",
+                        "AI that never makes mistakes"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Which statement about general AI is correct?",
+                      "options": [
+                        "It is common in every business today",
+                        "It remains a research goal",
+                        "It is the same as a spam filter"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-ai-machine-learning",
+                  "title": "How machine learning learns from data",
+                  "summary": "Training, models and predictions explained with a simple example.",
+                  "body": "Machine learning is a branch of AI in which a system learns patterns from examples. During training, it receives many examples with known answers and adjusts itself to reduce errors. The result is a model that can make predictions on new data.\n\nA spam filter trained on thousands of labelled emails learns which patterns are common in spam. When a new email arrives, the model estimates whether it is spam. The quality of the training data strongly affects the quality of the predictions.",
+                  "notes": "Poor, outdated or unfair data produces poor or unfair predictions.",
+                  "quiz": [
+                    {
+                      "question": "What is a model in machine learning?",
+                      "options": [
+                        "A learned pattern that makes predictions",
+                        "A physical robot",
+                        "A list of rules written by hand only"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Why does the quality of training data matter?",
+                      "options": [
+                        "It affects how well the model predicts",
+                        "It does not matter at all",
+                        "It only affects the colour of the output"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "module-ai-understanding-2",
+              "title": "Types of AI in practice",
+              "lessons": [
+                {
+                  "id": "lesson-ai-generative",
+                  "title": "Generative AI explained",
+                  "summary": "What generative AI creates and why its output must be checked.",
+                  "body": "Generative AI refers to models that create new content, such as text, images, audio or computer code, based on patterns learned from large amounts of data. It can produce useful drafts quickly.\n\nGenerated content can also be confidently wrong. A draft price list, legal statement or medical claim should always be checked by a qualified person before it is published.",
+                  "notes": "Treat generated content as a first draft, not a final answer.",
+                  "quiz": [
+                    {
+                      "question": "What does generative AI create?",
+                      "options": [
+                        "New content such as text or images",
+                        "Only physical products",
+                        "Only spreadsheets with no content"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Why should generated content be checked?",
+                      "options": [
+                        "It can be confidently wrong",
+                        "It is always perfect",
+                        "It cannot be read"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-ai-responsible-use",
+          "title": "Using AI Responsibly",
+          "modules": [
+            {
+              "id": "module-ai-responsible-1",
+              "title": "Good uses and limits",
+              "lessons": [
+                {
+                  "id": "lesson-ai-good-uses",
+                  "title": "Good uses of AI in a small business",
+                  "summary": "Choosing problems where AI can help and where it should not be used alone.",
+                  "body": "AI is most useful for repetitive, well-defined tasks with plenty of data, such as answering frequently asked questions, sorting messages, or forecasting demand from past sales.\n\nAI should not be the only decision-maker for tasks involving serious consequences, such as dismissing an employee, refusing a loan or giving medical advice. In those cases, a person must review the result and explain the decision.",
+                  "notes": "A good first use is a task that is repeated often and easy to check.",
+                  "quiz": [
+                    {
+                      "question": "Which task is a good first use of AI?",
+                      "options": [
+                        "Firing an employee alone",
+                        "Answering the same customer questions each day",
+                        "Giving medical advice without review"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Which decisions should not be left to AI alone?",
+                      "options": [
+                        "Decisions with serious consequences",
+                        "Choosing a font for a poster",
+                        "Sorting a list of product codes"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-ai-risks",
+                  "title": "Limits, risks and human review",
+                  "summary": "The main risks of AI, and simple habits that reduce them.",
+                  "body": "The main risks of AI include errors, bias, privacy problems and over-reliance. Bias can appear when training data reflects unfair patterns. Privacy problems arise when personal data is used without permission or protection.\n\nSimple habits reduce these risks: check important outputs, test results across different groups of people, collect only the data you need, and keep a person responsible for final decisions.",
+                  "notes": "Ask: who could be harmed if this output is wrong?",
+                  "quiz": [
+                    {
+                      "question": "What is bias in an AI system?",
+                      "options": [
+                        "Unfair patterns repeated from the data",
+                        "A fast internet connection",
+                        "A colourful interface"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Which habit reduces privacy risk?",
+                      "options": [
+                        "Collecting only the data you need",
+                        "Collecting all data forever",
+                        "Sharing data with everyone"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-subject-entrepreneurship",
+      "title": "Entrepreneurship",
+      "description": "Learn how to recognise opportunities, test ideas, plan a first business and reach the first customers. The lessons are practical and suitable for learners who want to start small and learn by doing.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-entre-starting-out",
+          "title": "Starting Out",
+          "modules": [
+            {
+              "id": "module-entre-starting-1",
+              "title": "The entrepreneurial mindset",
+              "lessons": [
+                {
+                  "id": "lesson-entre-mindset",
+                  "title": "The entrepreneurial mindset",
+                  "summary": "The habits that help entrepreneurs spot opportunities and keep learning.",
+                  "body": "An entrepreneur notices problems, imagines solutions and takes responsibility for acting on them. Curiosity, resilience, clear decision-making and financial awareness are habits that can be developed over time.\n\nFailure is useful information when it is recorded and reviewed. An entrepreneur who asks what went wrong and what will change next time learns faster than one who avoids trying.",
+                  "notes": "Write down one lesson from every setback.",
+                  "quiz": [
+                    {
+                      "question": "Which habit helps an entrepreneur spot opportunities?",
+                      "options": [
+                        "Curiosity",
+                        "Avoiding all questions",
+                        "Waiting for instructions"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "What makes a failure useful?",
+                      "options": [
+                        "Recording and reviewing it",
+                        "Ignoring it completely",
+                        "Repeating it without change"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-entre-validating",
+                  "title": "Validating a business idea",
+                  "summary": "Testing whether real customers have the problem and would pay for a solution.",
+                  "body": "Validation checks whether an idea is worth pursuing before large amounts of time and money are spent. Talk to ten to twenty potential customers. Ask about their current habits and problems rather than asking whether they like your idea.\n\nSigns of demand include people describing the problem without prompting, asking when they can buy, or paying a deposit. Polite compliments alone are not strong evidence.",
+                  "notes": "People are more reliable when they describe what they do than what they might do.",
+                  "quiz": [
+                    {
+                      "question": "What is the best question to ask a potential customer?",
+                      "options": [
+                        "Do you like my idea?",
+                        "How do you solve this problem today?",
+                        "Will you definitely buy it?"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Which is the strongest sign of demand?",
+                      "options": [
+                        "A polite compliment",
+                        "A customer paying a deposit",
+                        "A friend saying it sounds nice"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-entre-building",
+          "title": "Building the Business",
+          "modules": [
+            {
+              "id": "module-entre-building-1",
+              "title": "Planning and first sales",
+              "lessons": [
+                {
+                  "id": "lesson-entre-90-days",
+                  "title": "Planning the first 90 days",
+                  "summary": "Breaking the first three months into clear actions and checks.",
+                  "body": "A simple 90-day plan divides the first three months into three phases. In the first 30 days, test the offer with a small group of customers. In the next 30 days, improve the product and set prices. In the final 30 days, grow sales through referrals and repeat orders.\n\nEach phase should have a check. For example, after 30 days, ask whether customers bought again. A plan without checks cannot show whether it is working.",
+                  "notes": "A plan is a tool for learning, so review it at the end of each phase.",
+                  "quiz": [
+                    {
+                      "question": "What is the first phase of a 90-day plan focused on?",
+                      "options": [
+                        "Testing the offer with a small group",
+                        "Buying large equipment",
+                        "Closing the business"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Why does each phase need a check?",
+                      "options": [
+                        "To show whether the plan is working",
+                        "To make the plan longer",
+                        "To avoid talking to customers"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-entre-pricing-first-customers",
+                  "title": "Pricing and first customers",
+                  "summary": "Setting a price that covers costs and attracts the first buyers.",
+                  "body": "A price should cover the cost of making the product, the time spent, and a fair profit. Compare your price with similar offers nearby, but do not compete only on price if your quality is higher.\n\nMany entrepreneurs find their first customers through friends, family, local groups and referrals. Ask every satisfied customer for an introduction. Early reviews and recommendations build trust.",
+                  "notes": "Adding up costs including your time gives a more honest price.",
+                  "quiz": [
+                    {
+                      "question": "What should a price cover?",
+                      "options": [
+                        "Only the cost of materials",
+                        "Costs, time and a fair profit",
+                        "Only the competitor's price"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Where do many entrepreneurs find their first customers?",
+                      "options": [
+                        "Through friends, family and referrals",
+                        "Only through paid advertising",
+                        "They never need customers"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-subject-data-science",
+      "title": "Data Science",
+      "description": "Discover how to ask useful questions, prepare data carefully, summarise it correctly and avoid common reasoning errors. The subject combines simple statistics with sound judgement about evidence.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-ds-working-with-data",
+          "title": "Working With Data",
+          "modules": [
+            {
+              "id": "module-ds-data-1",
+              "title": "From question to clean data",
+              "lessons": [
+                {
+                  "id": "lesson-ds-question",
+                  "title": "Asking the right question",
+                  "summary": "Why a clear question decides which data is worth collecting.",
+                  "body": "Data science starts with a question. A clear question states what decision needs to be made and what information would help make it. Without that focus, data collection becomes slow and unhelpful.\n\nFor example, the question 'Are our customers happy?' is too broad. A better question is 'Did the proportion of customers who return within a month rise after we changed our packaging?' The better question tells you which data to collect.",
+                  "notes": "Write the decision first, then the question, then the data.",
+                  "quiz": [
+                    {
+                      "question": "Why does a clear question matter?",
+                      "options": [
+                        "It decides which data is worth collecting",
+                        "It removes the need for data",
+                        "It makes all data equally useful"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Which question is more specific?",
+                      "options": [
+                        "Are customers happy?",
+                        "Did repeat visits rise after the packaging change?",
+                        "What is happening?"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-ds-cleaning",
+                  "title": "Cleaning and checking data",
+                  "summary": "Four qualities of good data and simple steps to improve it.",
+                  "body": "Good data is accurate, complete, consistent and timely. Before analysis, remove duplicate records, use one format for dates and currency, and decide how to handle missing values.\n\nCheck for impossible values too. A negative age or a sale dated in the future signals an error that must be investigated before the data is used.",
+                  "notes": "Never analyse data you have not checked.",
+                  "quiz": [
+                    {
+                      "question": "Which of these is an impossible value?",
+                      "options": [
+                        "A customer age of 35",
+                        "A customer age of -4",
+                        "A price of 20"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "What should you do with duplicate records?",
+                      "options": [
+                        "Keep them all",
+                        "Remove them",
+                        "Double the totals"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-ds-finding-patterns",
+          "title": "Finding Patterns",
+          "modules": [
+            {
+              "id": "module-ds-patterns-1",
+              "title": "Summaries and relationships",
+              "lessons": [
+                {
+                  "id": "lesson-ds-average-spread",
+                  "title": "Averages, spread and outliers",
+                  "summary": "Why the median can tell a fairer story than the mean.",
+                  "body": "The mean adds all values and divides by the count. The median is the middle value after sorting. When a few values are very large or very small, the mean can be pulled away from a typical value.\n\nMonthly incomes of 20, 22, 25, 27 and 200 (in thousands) have a mean of 58.8 and a median of 25. The single high value is an outlier. Reporting both measures, and explaining the outlier, gives a clearer picture.",
+                  "notes": "Report the median when the data has extreme values.",
+                  "quiz": [
+                    {
+                      "question": "Using the values 20, 22, 25, 27 and 200, what is the median?",
+                      "options": [
+                        "25",
+                        "58.8",
+                        "200"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "What is an outlier?",
+                      "options": [
+                        "A value far away from the rest",
+                        "The most common value",
+                        "The total of all values"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-ds-correlation",
+                  "title": "Correlation and careful conclusions",
+                  "summary": "Why two measures rising together do not prove that one causes the other.",
+                  "body": "Correlation means two measures tend to change together. It does not show that one causes the other. Ice cream sales and swimming accidents both rise in hot weather, but the shared cause is temperature.\n\nBefore acting on a pattern, ask whether a third factor could explain it, whether the sample is representative, and whether the pattern holds over a longer period.",
+                  "notes": "Look for a third factor before claiming cause and effect.",
+                  "quiz": [
+                    {
+                      "question": "Why do ice cream sales and swimming accidents rise together?",
+                      "options": [
+                        "Ice cream causes swimming accidents",
+                        "Hot weather is a shared cause",
+                        "They are unrelated by chance only"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Which question helps test a pattern before acting?",
+                      "options": [
+                        "Can we ignore the sample?",
+                        "Does the pattern hold over a longer period?",
+                        "Is the chart colourful?"
+                      ],
+                      "answer": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-subject-business-intelligence",
+      "title": "Business Intelligence",
+      "description": "Learn how business information is turned into key performance indicators, reports and dashboards that support management decisions. The lessons show how to design useful measures and read them carefully.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-bi-foundations",
+          "title": "Foundations of BI",
+          "modules": [
+            {
+              "id": "module-bi-foundations-1",
+              "title": "What BI does",
+              "lessons": [
+                {
+                  "id": "lesson-bi-what-it-does",
+                  "title": "What business intelligence does",
+                  "summary": "How BI collects, organises and presents business information for managers.",
+                  "body": "Business intelligence collects information from sources such as sales records, stock systems and accounts. It organises that information, measures performance and presents the results so managers can decide what to do.\n\nBI usually describes what has happened, using agreed measures reviewed regularly. Data science often explores data more widely and builds predictive models. Many organisations use both.",
+                  "notes": "BI is only useful when decision-makers trust the numbers.",
+                  "quiz": [
+                    {
+                      "question": "What is the main purpose of business intelligence?",
+                      "options": [
+                        "To help managers make better decisions",
+                        "To replace all staff",
+                        "To store data without reviewing it"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "What does BI usually focus on?",
+                      "options": [
+                        "Describing what has happened using agreed measures",
+                        "Predicting every future event",
+                        "Designing product packaging"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-bi-kpis",
+                  "title": "Key performance indicators",
+                  "summary": "Choosing a few measures that connect directly to important goals.",
+                  "body": "A key performance indicator (KPI) is a measure that shows progress toward an important goal. Useful KPIs are few, clearly defined and linked to a decision. Revenue, gross margin, average order value and customer retention are common examples.\n\nEvery KPI needs a written definition. Two teams may calculate retention differently, so agreeing on the formula prevents confusion.",
+                  "notes": "A KPI with no definition is a source of argument, not insight.",
+                  "quiz": [
+                    {
+                      "question": "What makes a good KPI?",
+                      "options": [
+                        "Many measures with no definitions",
+                        "Few measures linked to decisions",
+                        "Measures chosen at random"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Why write down each KPI's definition?",
+                      "options": [
+                        "So everyone calculates it the same way",
+                        "So it can be hidden",
+                        "So it is never reviewed"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-bi-reports-dashboards",
+          "title": "Reports and Dashboards",
+          "modules": [
+            {
+              "id": "module-bi-reports-1",
+              "title": "Designing and reading",
+              "lessons": [
+                {
+                  "id": "lesson-bi-dashboard-design",
+                  "title": "Designing a useful dashboard",
+                  "summary": "Principles for dashboards that people understand quickly.",
+                  "body": "A dashboard shows key measures at a glance. A useful dashboard shows only a few KPIs, labels every chart with a title, units and time period, and compares each result with a target or the previous period.\n\nAvoid decorative charts that make comparison harder. Filters for time, location or product are helpful, but the default view should be simple enough to read in under a minute.",
+                  "notes": "If a chart needs a long explanation, it may be the wrong chart.",
+                  "quiz": [
+                    {
+                      "question": "What should every chart on a dashboard include?",
+                      "options": [
+                        "A title, units and time period",
+                        "Only colour",
+                        "No labels"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "What helps a result become meaningful?",
+                      "options": [
+                        "A comparison with a target or previous period",
+                        "A larger font only",
+                        "Removing the date"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-bi-reading-reports",
+                  "title": "Reading a report step by step",
+                  "summary": "A four-step method for reading a report before taking action.",
+                  "body": "Start by checking the time period and the date of the last update. Then read the definition of each KPI, because definitions differ between teams. Compare the result with the target, and finally ask why the number changed before deciding what to do.\n\nFor example, if gross margin falls from 40% to 35%, the cause might be rising supplier costs, discounting, or a change in product mix. The report shows the change; the investigation finds the cause.",
+                  "notes": "Ask why before you act.",
+                  "quiz": [
+                    {
+                      "question": "What is the first thing to check in a report?",
+                      "options": [
+                        "The time period and last update",
+                        "The colour scheme",
+                        "The author's photo"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Gross margin falls from 40% to 35%. What should you do first?",
+                      "options": [
+                        "Ask why it changed",
+                        "Immediately double all prices",
+                        "Ignore it"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-subject-digital-business",
+      "title": "Digital Business",
+      "description": "Understand how online businesses are built, how they earn money and how they run every day. The lessons cover business models, customer journeys and the operations that keep digital promises reliable.",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "structure": [
+        {
+          "id": "topic-digital-going-online",
+          "title": "Going Online",
+          "modules": [
+            {
+              "id": "module-digital-online-1",
+              "title": "Building blocks and journeys",
+              "lessons": [
+                {
+                  "id": "lesson-digital-building-blocks",
+                  "title": "Digital business building blocks",
+                  "summary": "The online presence, payments, marketing and delivery that make a digital business work.",
+                  "body": "A digital business uses the internet and digital tools to create, market, sell and deliver value. Its main building blocks are an online presence such as a website, app or social profile; secure payment methods; digital marketing; and delivery with customer support.\n\nEach block depends on the others. Attractive marketing brings visitors, but a slow checkout or unclear delivery terms loses them. Strong digital businesses connect the blocks so the customer experience feels smooth.",
+                  "notes": "Test your checkout on a mobile phone before launch.",
+                  "quiz": [
+                    {
+                      "question": "Which is a building block of a digital business?",
+                      "options": [
+                        "Secure payment methods",
+                        "A printed billboard only",
+                        "A fixed shop counter"
+                      ],
+                      "answer": 0
+                    },
+                    {
+                      "question": "Why do the building blocks depend on each other?",
+                      "options": [
+                        "A weak block can lose customers even if others are strong",
+                        "They never interact",
+                        "Only marketing matters"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-digital-customer-journey",
+                  "title": "The online customer journey",
+                  "summary": "How customers discover, evaluate, purchase and return.",
+                  "body": "Online customers usually discover a business through search or social media, evaluate it through product pages and reviews, purchase through a checkout, and return if delivery and support were good.\n\nEach stage needs attention. Clear product photos help evaluation, a simple checkout helps purchase, and prompt delivery updates encourage the customer to return.",
+                  "notes": "Map your own customer journey step by step, and find the stage where people leave.",
+                  "quiz": [
+                    {
+                      "question": "Which step comes after purchase in the journey?",
+                      "options": [
+                        "Discover",
+                        "Return if delivery and support were good",
+                        "Evaluate"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "What helps customers evaluate an online offer?",
+                      "options": [
+                        "Clear product pages and reviews",
+                        "A hidden price",
+                        "No photos"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-digital-models-operations",
+          "title": "Digital Models and Operations",
+          "modules": [
+            {
+              "id": "module-digital-models-1",
+              "title": "Earning and running",
+              "lessons": [
+                {
+                  "id": "lesson-digital-models",
+                  "title": "Common online business models",
+                  "summary": "Six common ways online businesses earn money and their main risks.",
+                  "body": "Online businesses earn money in several ways. E-commerce sells physical products online. Subscriptions charge regular payments for access or delivery. Digital products sell files such as e-books or templates. Marketplaces connect buyers and sellers for a fee.\n\nEvery model has a main risk. E-commerce faces stock and delivery costs, subscriptions face cancellations, and digital products face copying and low perceived value.",
+                  "notes": "Choose a model that matches the skills and resources you already have.",
+                  "quiz": [
+                    {
+                      "question": "How does a subscription model earn money?",
+                      "options": [
+                        "Through a one-time sale only",
+                        "Through regular recurring payments",
+                        "Through advertising only"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "What is a main risk of digital products?",
+                      "options": [
+                        "Copying and low perceived value",
+                        "Shipping heavy boxes",
+                        "Running out of physical stock"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-digital-operations",
+                  "title": "Running digital operations well",
+                  "summary": "Keeping inventory, orders, customers and analytics organised.",
+                  "body": "Digital operations keep the promise made online. Inventory must be updated across every sales channel, orders need payment confirmation and tracking, and customer messages should be answered promptly.\n\nAnalytics help improve the business. Reviewing visits, conversions and repeat purchases each week shows which changes help customers most. A campaign that costs 600 and brings 30 buyers has a cost of 600 &divide; 30 = 20 per buyer.",
+                  "notes": "Review operations weekly, even when the business is small.",
+                  "quiz": [
+                    {
+                      "question": "A campaign costs 600 and brings 30 buyers. What is the cost per buyer?",
+                      "options": [
+                        "18",
+                        "20",
+                        "30"
+                      ],
+                      "answer": 1
+                    },
+                    {
+                      "question": "Why keep inventory updated across all channels?",
+                      "options": [
+                        "So customers are not promised stock that does not exist",
+                        "So prices never change",
+                        "So there is no need for orders"
+                      ],
+                      "answer": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "published": true
+    }
+  ]
 }

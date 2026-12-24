@@ -1,3 +1,134 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-gallery-business-canvas",
+      "title": "Business model canvas",
+      "caption": "A simple map of how a business creates, delivers and captures value.",
+      "category": "Business education",
+      "type": "image",
+      "src": "assets/gallery/gallery-business-canvas.png",
+      "alt": "Business model canvas. A simple map of how a business creates, delivers and captures value.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-gallery-revenue-expenses-profit",
+      "title": "Revenue, costs and profit",
+      "caption": "Revenue minus costs leaves profit, shown as a bar comparison.",
+      "category": "Business education",
+      "type": "image",
+      "src": "assets/gallery/gallery-revenue-expenses-profit.png",
+      "alt": "Revenue, costs and profit. Revenue minus costs leaves profit, shown as a bar comparison.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-gallery-percentage-shares",
+      "title": "Percentage shares",
+      "caption": "Fractions and percentages describe the same part of a whole.",
+      "category": "Mathematics",
+      "type": "image",
+      "src": "assets/gallery/gallery-percentage-shares.png",
+      "alt": "Percentage shares. Fractions and percentages describe the same part of a whole.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-gallery-ratio-parts",
+      "title": "Ratio in parts",
+      "caption": "A 3 to 1 ratio shared across four equal parts of a total.",
+      "category": "Mathematics",
+      "type": "image",
+      "src": "assets/gallery/gallery-ratio-parts.png",
+      "alt": "Ratio in parts. A 3 to 1 ratio shared across four equal parts of a total.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-gallery-neural-network",
+      "title": "Simple neural network",
+      "caption": "Information flows from input to hidden layers and then to an output.",
+      "category": "Artificial intelligence",
+      "type": "image",
+      "src": "assets/gallery/gallery-neural-network.png",
+      "alt": "Simple neural network. Information flows from input to hidden layers and then to an output.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-gallery-machine-learning-flow",
+      "title": "How machine learning works",
+      "caption": "Examples train a model, which then makes predictions on new data.",
+      "category": "Artificial intelligence",
+      "type": "image",
+      "src": "assets/gallery/gallery-machine-learning-flow.png",
+      "alt": "How machine learning works. Examples train a model, which then makes predictions on new data.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-gallery-trend-line",
+      "title": "Trend over time",
+      "caption": "A line chart shows whether a measure is rising, falling or steady.",
+      "category": "Data visualisation",
+      "type": "image",
+      "src": "assets/gallery/gallery-trend-line.png",
+      "alt": "Trend over time. A line chart shows whether a measure is rising, falling or steady.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-gallery-scatter-relationship",
+      "title": "Relationship between two measures",
+      "caption": "A scatter plot shows how two values move together.",
+      "category": "Data visualisation",
+      "type": "image",
+      "src": "assets/gallery/gallery-scatter-relationship.png",
+      "alt": "Relationship between two measures. A scatter plot shows how two values move together.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-gallery-learning-modules",
+      "title": "Learning in short modules",
+      "caption": "Topics, lessons, quizzes and resources arranged in small, clear parts.",
+      "category": "Digital learning",
+      "type": "image",
+      "src": "assets/gallery/gallery-learning-modules.png",
+      "alt": "Learning in short modules. Topics, lessons, quizzes and resources arranged in small, clear parts.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-gallery-entrepreneurship-steps",
+      "title": "From idea to growth",
+      "caption": "A practical path that tests each stage before expanding.",
+      "category": "Entrepreneurship",
+      "type": "image",
+      "src": "assets/gallery/gallery-entrepreneurship-steps.png",
+      "alt": "From idea to growth. A practical path that tests each stage before expanding.",
+      "ratio": "",
+      "date": "2026-12-24",
+      "featured": false,
+      "published": true
+    }
+  ]
 }

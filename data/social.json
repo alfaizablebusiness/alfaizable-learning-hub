@@ -1,3 +1,64 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-social-what-is-business",
+      "title": "What Is Business?",
+      "platform": "Other",
+      "caption": "What is a business? An organisation that offers goods or services to customers in exchange for money, creating value and aiming for a steady income. Learn more in our Business Fundamentals PDF.",
+      "image": "assets/images/social-what-is-business.png",
+      "url": "",
+      "date": "2026-12-24",
+      "published": true
+    },
+    {
+      "id": "item-social-how-business-makes-money",
+      "title": "How Does a Business Make Money?",
+      "platform": "Other",
+      "caption": "How does a business make money? Customers pay for value. Revenue is the money received from sales, and profit is what remains after costs are paid.",
+      "image": "assets/images/social-how-business-makes-money.png",
+      "url": "",
+      "date": "2026-12-24",
+      "published": true
+    },
+    {
+      "id": "item-social-revenue-expenses-profit",
+      "title": "Revenue vs Expenses vs Profit",
+      "platform": "Other",
+      "caption": "Revenue vs expenses vs profit. Revenue is the money coming in, expenses are the money going out, and profit is the difference. Example: 180,000 revenue minus 150,000 total costs leaves 30,000 profit.",
+      "image": "assets/images/social-revenue-expenses-profit.png",
+      "url": "",
+      "date": "2026-12-24",
+      "published": true
+    },
+    {
+      "id": "item-social-what-is-ai",
+      "title": "What Is Artificial Intelligence?",
+      "platform": "Other",
+      "caption": "What is artificial intelligence? Computer systems that perform tasks which usually need human judgement, such as recognising patterns and making predictions. Most AI today is narrow and needs human review.",
+      "image": "assets/images/social-what-is-ai.png",
+      "url": "",
+      "date": "2026-12-24",
+      "published": true
+    },
+    {
+      "id": "item-social-math-in-business",
+      "title": "Why Is Mathematics Important in Business?",
+      "platform": "Other",
+      "caption": "Why is mathematics important in business? Percentages show discounts and growth, averages summarise sales, and break-even analysis shows how much you must sell to cover costs.",
+      "image": "assets/images/social-math-in-business.png",
+      "url": "",
+      "date": "2026-12-24",
+      "published": true
+    },
+    {
+      "id": "item-social-understanding-data",
+      "title": "Understanding Data in Business",
+      "platform": "Other",
+      "caption": "Understanding data in business. Good data is accurate, complete and recent. When data has extreme values, the median can give a fairer picture than the mean.",
+      "image": "assets/images/social-understanding-data.png",
+      "url": "",
+      "date": "2026-12-24",
+      "published": true
+    }
+  ]
 }

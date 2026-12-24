@@ -1,3 +1,18 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-team-baitulhassan-shaikh",
+      "name": "Baitulhassan Shaikh",
+      "designation": "Founder / Educational Creator",
+      "bio": "Founder and educational creator of ALFAIZABLE BUSINESS.",
+      "photo": "assets/team/baitulhassan-shaikh-placeholder.png",
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "instagram": "",
+        "x": ""
+      },
+      "published": true
+    }
+  ]
 }

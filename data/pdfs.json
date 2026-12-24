@@ -1,3 +1,124 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-pdf-business-fundamentals",
+      "title": "Business Fundamentals",
+      "description": "How businesses are formed, what they offer and who they serve. Topics included: Introduction to Business; What Is a Business?; Products, Services and Customers.",
+      "category": "Business Fundamentals",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/business-fundamentals.pdf",
+      "cover": "assets/thumbnails/business-fundamentals-cover.jpg",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-pdf-business-planning",
+      "title": "Business Planning",
+      "description": "A practical guide to writing a simple plan and setting clear goals. Topics included: How to Build a Simple Business Plan; Goals, Market and Business Strategy.",
+      "category": "Business Planning",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/business-planning.pdf",
+      "cover": "assets/thumbnails/business-planning-cover.jpg",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-pdf-marketing-fundamentals",
+      "title": "Marketing Fundamentals",
+      "description": "Understanding customers, communicating value and measuring results. Topics included: Marketing Fundamentals; Understanding Customers and Promotion.",
+      "category": "Marketing",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/marketing-fundamentals.pdf",
+      "cover": "assets/thumbnails/marketing-fundamentals-cover.jpg",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-pdf-finance-revenue-expenses-profit",
+      "title": "Revenue, Expenses and Profit",
+      "description": "The money basics every learner needs, with worked examples and formulas. Topics included: Revenue, Expenses and Profit; Basic Business Calculations.",
+      "category": "Finance",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/finance-revenue-expenses-profit.pdf",
+      "cover": "assets/thumbnails/finance-revenue-expenses-profit-cover.jpg",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-pdf-introduction-to-entrepreneurship",
+      "title": "Introduction to Entrepreneurship",
+      "description": "Who entrepreneurs are, how they think, and how ideas become businesses. Topics included: Introduction to Entrepreneurship; Finding and Developing Business Ideas.",
+      "category": "Entrepreneurship",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/introduction-to-entrepreneurship.pdf",
+      "cover": "assets/thumbnails/introduction-to-entrepreneurship-cover.jpg",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-pdf-artificial-intelligence-fundamentals",
+      "title": "Introduction to Artificial Intelligence",
+      "description": "What AI is, how it learns, and how businesses use it responsibly. Topics included: Introduction to AI; Practical Uses of AI in Business.",
+      "category": "Artificial Intelligence",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/artificial-intelligence-fundamentals.pdf",
+      "cover": "assets/thumbnails/artificial-intelligence-fundamentals-cover.jpg",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-pdf-mathematics-percentages-ratios",
+      "title": "Percentages, Ratios and Business Calculations",
+      "description": "Clear methods for percentages, ratios, averages and growth, with worked examples. Topics included: Percentages, Ratios and Business Calculations; Practical Mathematical Examples.",
+      "category": "Mathematics",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/mathematics-percentages-ratios.pdf",
+      "cover": "assets/thumbnails/mathematics-percentages-ratios-cover.jpg",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "item-pdf-data-science-introduction",
+      "title": "Introduction to Data Science",
+      "description": "Asking good questions, understanding data and drawing careful conclusions. Topics included: Introduction to Data Science; Understanding and Using Data.",
+      "category": "Data Science",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/data-science-introduction.pdf",
+      "cover": "assets/thumbnails/data-science-introduction-cover.jpg",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-pdf-business-intelligence-introduction",
+      "title": "Introduction to Business Intelligence",
+      "description": "Turning business data into reports, dashboards and better decisions. Topics included: Introduction to Business Intelligence; Understanding Business Reports and Dashboards.",
+      "category": "Business Intelligence",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/business-intelligence-introduction.pdf",
+      "cover": "assets/thumbnails/business-intelligence-introduction-cover.jpg",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "item-pdf-digital-business-introduction",
+      "title": "Introduction to Digital Business",
+      "description": "How online businesses are built, how they earn, and how they run every day. Topics included: Introduction to Digital Business; Online Business Models and Digital Operations.",
+      "category": "Digital Business",
+      "level": "Beginner",
+      "date": "2026-12-24",
+      "file": "assets/pdfs/digital-business-introduction.pdf",
+      "cover": "assets/thumbnails/digital-business-introduction-cover.jpg",
+      "featured": false,
+      "published": true
+    }
+  ]
 }

@@ -20,9 +20,23 @@
     "tiktok": null
   },
   "homepage": {
-    "featuredPdfIds": [],
-    "featuredBookIds": [],
+    "featuredPdfIds": [
+      "item-pdf-business-fundamentals",
+      "item-pdf-finance-revenue-expenses-profit",
+      "item-pdf-marketing-fundamentals",
+      "item-pdf-mathematics-percentages-ratios"
+    ],
+    "featuredBookIds": [
+      "item-book-fundamentals-of-business",
+      "item-book-young-entrepreneurs-guide",
+      "item-book-ai-and-the-future-of-business"
+    ],
     "featuredVideoIds": [],
-    "featuredTopicIds": []
+    "featuredTopicIds": [
+      "item-subject-business",
+      "item-subject-mathematics",
+      "item-subject-artificial-intelligence",
+      "item-subject-entrepreneurship"
+    ]
   }
 }

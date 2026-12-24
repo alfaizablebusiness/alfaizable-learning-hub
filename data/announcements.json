@@ -1,3 +1,20 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "item-announcement-welcome",
+      "title": "Welcome to ALFAIZABLE BUSINESS",
+      "date": "2026-12-24",
+      "pinned": true,
+      "published": true,
+      "body": "Welcome to the ALFAIZABLE Learning Hub, the educational platform of ALFAIZABLE BUSINESS, created by Baitulhassan Shaikh. Here you will find PDFs, digital books, subjects with lessons and quizzes, articles and a gallery to build practical business, money, mathematics and digital skills."
+    },
+    {
+      "id": "item-announcement-resources",
+      "title": "Explore Our Educational Learning Resources",
+      "date": "2026-12-24",
+      "pinned": false,
+      "published": true,
+      "body": "Browse the PDF Library, Digital Books, Topics and Lessons, Articles and Gallery. Each section is written to be practical and beginner-friendly, and new resources will be added over time."
+    }
+  ]
 }
