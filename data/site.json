@@ -6,14 +6,14 @@
     "_note": "Leave a value as null until the real details are supplied. The public Contact page shows 'to be provided' for null values and never displays invented details.",
     "address": null,
     "phone": null,
-    "email": null,
+    "email": "alfaizablebusines@gmail.com",
     "whatsapp": null,
     "website": null
   },
   "social": {
     "_note": "Add the real profile URL when supplied. Null links are hidden on the public site.",
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/alfaiz_able_business/",
     "youtube": null,
     "linkedin": null,
     "x": null,
