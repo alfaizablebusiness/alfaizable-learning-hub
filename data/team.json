@@ -5,14 +5,15 @@
       "name": "Baitulhassan Shaikh",
       "designation": "Founder / Educational Creator",
       "bio": "Founder and educational creator of ALFAIZABLE BUSINESS.",
-      "photo": "assets/team/baitulhassan-shaikh-placeholder.png",
+      "photo": "assets/team/56ac305f-a2f8-4299-931a-038a938295f6.png",
       "social": {
         "linkedin": "",
         "facebook": "",
-        "instagram": "",
-        "x": ""
+        "instagram": "https://www.instagram.com/alfaiz_able_business/",
+        "x": "https://x.com/ALFAIZABLEBIZ"
       },
-      "published": true
+      "published": true,
+      "updatedAt": "2026-12-24T11:45:40.592Z"
     }
   ]
 }
