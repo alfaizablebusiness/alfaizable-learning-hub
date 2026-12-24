@@ -1,36 +1,3 @@
 {
-  "items": [
-    {
-      "id": "item-t6861",
-      "published": true,
-      "createdAt": "2026-12-23T07:25:42.745Z",
-      "pages": [],
-      "title": "How to Start a Business: A Step-by-Step Worldwide Guide",
-      "author": "Bait-ul-hassan Shaikh",
-      "description": "Want to start your own business but don't know where to begin? This easy, colorful 12-page guide takes you from first idea to launch, step by step.\n\nInside you will learn:\n• How to find and test a business idea\n• How to understand your market and competitors\n• How to write a simple business plan\n• How to choose a legal structure and register\n• How to work out startup costs and loan payments\n• How to set prices and find your break-even point\n• How to plan profit, cash flow and taxes\n• How to market and launch your business\n\nIt includes a worked coffee cart example, clear formulas, a 12-month forecast and a 90-day action plan. Ideal for students, beginners and first-time business owners anywhere in the world.",
-      "category": "Business",
-      "level": "Beginner",
-      "date": "2026-12-23",
-      "featured": true,
-      "file": "assets/books/how_to_start_a_business-2.pdf",
-      "cover": "assets/books/cover_a4.png",
-      "updatedAt": "2026-12-23T07:54:58.716Z"
-    },
-    {
-      "id": "item-taah3",
-      "published": true,
-      "createdAt": "2026-12-23T07:28:52.359Z",
-      "pages": [],
-      "title": "Business Calculations Handbook: 42 Formulas with Solved Examples",
-      "author": "Bait-ul-hassan Shaikh",
-      "description": "42 business formulas made easy, with solved examples: profit, pricing, break-even, cash flow, loans and more.",
-      "category": "Business",
-      "level": "Intermediate",
-      "date": "2026-12-23",
-      "featured": true,
-      "cover": "assets/books/handbook_cover_a4.png",
-      "file": "assets/books/business_calculations_handbook.pdf",
-      "updatedAt": "2026-12-23T07:55:07.603Z"
-    }
-  ]
+  "items": []
 }
